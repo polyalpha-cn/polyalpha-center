@@ -1,0 +1,12 @@
+.env
+.env.save
+*.save
+__pycache__/
+*.pyc
+*.pyo
+venv/
+.venv/
+*.db
+*.log
+logs/
+.DS_Store
